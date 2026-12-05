@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A blog about my journey as a Computer Science student, from 1st year to OJT.">
+<title>All Posts | Your Name's CS Journey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Literata:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+<header class="site-header">
+  <a class="brand" href="index.html">Your Name<span>'s CS Journey</span></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="posts.html" aria-current="page">All Posts</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">Dark</button>
+</header>
+<main id="main">
+
+<section class="wrap">
+  <h1>All posts</h1>
+  <p class="lead">Eight posts in order, from 1st year to the final reflection.</p>
+  <div class="tools">
+    <label for="search" class="sr">Search posts</label>
+    <input id="search" type="search" placeholder="Search posts, e.g. Git, capstone, OJT">
+    <div class="chips" role="group" aria-label="Filter posts">
+      <button class="chip active" data-filter="All">All</button>
+      <button class="chip" data-filter="Academics">Academics</button>
+      <button class="chip" data-filter="OJT">OJT</button>
+    </div>
+  </div>
+  <p id="count" class="muted" aria-live="polite"></p>
+  <ul class="grid" id="postList"><li class="post-card" data-group="Academics" data-text="learning to think like a programmer my first year of cs: programming 1, discrete math, and my first real bugs. 1st year">
+  <span class="tag academics">1st Year</span>
+  <h3><a href="posts/year-1.html">Learning to Think Like a Programmer</a></h3>
+  <p>My first year of CS: Programming 1, Discrete Math, and my first real bugs.</p>
+  <time datetime="2023-03-15">2023-03-15</time>
+</li><li class="post-card" data-group="Academics" data-text="data structures and many late nights data structures, oop, and databases: where the real coursework began. 2nd year">
+  <span class="tag academics">2nd Year</span>
+  <h3><a href="posts/year-2.html">Data Structures and Many Late Nights</a></h3>
+  <p>Data Structures, OOP, and databases: where the real coursework began.</p>
+  <time datetime="2024-03-15">2024-03-15</time>
+</li><li class="post-card" data-group="Academics" data-text="building real software web development, software engineering, and my first team projects with git. 3rd year">
+  <span class="tag academics">3rd Year</span>
+  <h3><a href="posts/year-3.html">Building Real Software</a></h3>
+  <p>Web development, Software Engineering, and my first team projects with Git.</p>
+  <time datetime="2025-03-15">2025-03-15</time>
+</li><li class="post-card" data-group="Academics" data-text="capstone and getting ready for work capstone, advanced electives, and preparing to leave the classroom. 4th year">
+  <span class="tag academics">4th Year</span>
+  <h3><a href="posts/year-4.html">Capstone and Getting Ready for Work</a></h3>
+  <p>Capstone, advanced electives, and preparing to leave the classroom.</p>
+  <time datetime="2025-10-15">2025-10-15</time>
+</li><li class="post-card" data-group="OJT" data-text="day one: stepping into the office orientation, setting up my environment, and meeting the team. ojt week 1">
+  <span class="tag ojt">OJT Week 1</span>
+  <h3><a href="posts/ojt-1.html">Day One: Stepping Into the Office</a></h3>
+  <p>Orientation, setting up my environment, and meeting the team.</p>
+  <time datetime="2026-01-20">2026-01-20</time>
+</li><li class="post-card" data-group="OJT" data-text="my first real feature working on production code, code reviews, and learning from feedback. ojt midterm">
+  <span class="tag ojt">OJT Midterm</span>
+  <h3><a href="posts/ojt-2.html">My First Real Feature</a></h3>
+  <p>Working on production code, code reviews, and learning from feedback.</p>
+  <time datetime="2026-03-05">2026-03-05</time>
+</li><li class="post-card" data-group="OJT" data-text="wrapping up and looking back finishing my tasks, presenting my work, and saying goodbye to the team. ojt final weeks">
+  <span class="tag ojt">OJT Final Weeks</span>
+  <h3><a href="posts/ojt-3.html">Wrapping Up and Looking Back</a></h3>
+  <p>Finishing my tasks, presenting my work, and saying goodbye to the team.</p>
+  <time datetime="2026-05-10">2026-05-10</time>
+</li><li class="post-card" data-group="OJT" data-text="final reflection: from hello world to the workplace looking back at the whole journey and where i want to go next. final reflection">
+  <span class="tag ojt">Final Reflection</span>
+  <h3><a href="posts/reflection.html">Final Reflection: From Hello World to the Workplace</a></h3>
+  <p>Looking back at the whole journey and where I want to go next.</p>
+  <time datetime="2026-06-01">2026-06-01</time>
+</li></ul>
+  <p id="empty" class="muted" hidden>No posts match your search. Try a different word or clear the filter.</p>
+</section>
+</main>
+<footer class="site-footer">
+  <p>&copy; 2026 Your Name. Built with plain HTML, CSS, and JavaScript.</p>
+  <a href="#top" id="toTop" class="to-top">Back to top</a>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
