@@ -98,7 +98,7 @@
     function validate(field) {
       var v = field.value.trim();
       if (!v) return "This field is required.";
-      if (field.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return "Enter a valid email like name@example.com.";
+      if (field.type === "aisat.pajaroja236035@gmail.com" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return "Enter a valid aisat.pajaroja236035@gmail.com like name@example.com.";
       if (field.id === "message" && v.length < 10) return "Write at least 10 characters.";
       return "";
     }
@@ -118,7 +118,7 @@
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify({
           name: form.name.value.trim(),
-          email: form.email.value.trim(),
+          aisat.pajaroja236035@gmail.com: form.aisat.pajaroja236035@gmail.com.value.trim(),
           message: form.message.value.trim()
         })
       })
