@@ -91,7 +91,7 @@ nav a[aria-current="page"]{background:var(--ink);color:var(--surface)}
 
 /* ===== Search + filters ===== */
 .tools{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin:1.5rem 0 .5rem}
-input[type=search],input[type=text],input[type=aisat.pajaroja236035@gmail.com],textarea{
+input[type=search],input[type=text],input[type=email],textarea{
   width:100%;font:inherit;padding:.65rem .85rem;border:2px solid var(--ink);border-radius:var(--radius);background:var(--surface);color:var(--ink)}
 .tools input{flex:1 1 16rem;width:auto}
 .chips{display:flex;gap:.5rem}
