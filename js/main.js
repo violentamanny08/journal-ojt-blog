@@ -113,8 +113,9 @@
       if (!ok) { status.textContent = "Please fix the errors above."; return; }
 
       status.textContent = "Sending...";
-      fetch(ENDPOINT, {
+        fetch(ENDPOINT, {
         method: "POST",
+        mode: "no-cors",
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify({
           name: form.name.value.trim(),
