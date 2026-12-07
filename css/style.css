@@ -136,3 +136,10 @@ input.invalid,textarea.invalid{border-color:#C62828}
   html{scroll-behavior:auto}
   .btn:hover{transform:none}
 }
+/* ===== Welcome screen ===== */
+.welcome{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:1.25rem;background-color:var(--paper);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;transition:opacity .4s,visibility .4s}
+.welcome.leaving{opacity:0;visibility:hidden}
+.welcome-card{width:100%;max-width:30rem;text-align:center;background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius);padding:2rem 1.5rem;box-shadow:6px 6px 0 var(--ink)}
+.welcome-photo{display:block;width:9rem;height:9rem;margin:0 auto 1rem;border-radius:50%;object-fit:cover;border:3px solid var(--ink);background:var(--mark)}
+.welcome-card h1{font-size:clamp(1.6rem,6vw,2.4rem);margin:.25rem 0 .5rem}
+.welcome-card p{color:var(--muted);margin:0 0 1.25rem}

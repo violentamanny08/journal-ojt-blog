@@ -10,6 +10,15 @@
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
+  <div class="welcome" id="welcome" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+  <div class="welcome-card">
+    <img class="welcome-photo" src="profile.jpg" alt="Photo of Mark Joshua T. Pajaroja" onerror="this.style.display='none'">
+    <h1 id="welcomeTitle">Mark Joshua T. Pajaroja</h1>
+    <p>My CS Journey: 1st Year to OJT</p>
+    <button class="btn" id="enterBtn" type="button">Enter the blog</button>
+  </div>
+</div>
+<script>try{if(sessionStorage.getItem("entered")){var w=document.getElementById("welcome");w.parentNode.removeChild(w);}}catch(e){}</script>
 <a class="skip" href="#main">Skip to content</a>
 <div class="progress" id="progress"></div>
 <header class="site-header">

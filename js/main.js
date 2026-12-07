@@ -142,3 +142,24 @@
     });
   }
 })();
+/* Welcome screen: shows once per browser session */
+(function () {
+  "use strict";
+  var welcome = document.getElementById("welcome");
+  if (!welcome) return;
+  var btn = document.getElementById("enterBtn");
+
+  function enter() {
+    welcome.classList.add("leaving");
+    document.body.style.overflow = "";
+    try { sessionStorage.setItem("entered", "1"); } catch (e) {}
+    setTimeout(function () { welcome.remove(); }, 450);
+  }
+
+  document.body.style.overflow = "hidden";
+  btn.focus();
+  btn.addEventListener("click", enter);
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && document.getElementById("welcome")) enter();
+  });
+})();
