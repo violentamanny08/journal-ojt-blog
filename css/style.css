@@ -140,6 +140,32 @@ input.invalid,textarea.invalid{border-color:#C62828}
 .welcome{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:1.25rem;background-color:var(--paper);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;transition:opacity .4s,visibility .4s}
 .welcome.leaving{opacity:0;visibility:hidden}
 .welcome-card{width:100%;max-width:30rem;text-align:center;background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius);padding:2rem 1.5rem;box-shadow:6px 6px 0 var(--ink)}
-.welcome-photo{display:block;width:9rem;height:9rem;margin:0 auto 1rem;border-radius:50%;object-fit:cover;border:3px solid var(--ink);background:var(--mark)}
+.welcome-photo{display:block;width:9rem;height:9rem;margin:0 auto 1rem;border-radius:50%;object-fit:cover;object-position:center 15%;border:3px solid var(--ink);background:var(--mark)}
 .welcome-card h1{font-size:clamp(1.6rem,6vw,2.4rem);margin:.25rem 0 .5rem}
 .welcome-card p{color:var(--muted);margin:0 0 1.25rem}
+/* ===== Welcome screen animation ===== */
+.welcome{animation:drift 24s linear infinite}
+@keyframes drift{from{background-position:0 0}to{background-position:32px 32px}}
+
+.welcome-card{animation:rise .7s cubic-bezier(.2,.8,.2,1) both;transition:transform .4s,opacity .4s}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.96)}to{opacity:1;transform:none}}
+
+.welcome-photo{animation:pop .6s .25s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+
+.welcome-card h1{animation:fadeup .6s .5s ease both}
+.welcome-card p{animation:fadeup .6s .65s ease both}
+#enterBtn{animation:fadeup .6s .8s ease both,ring 2s 1.6s infinite}
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes ring{
+  0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 55%,transparent)}
+  70%{box-shadow:0 0 0 14px transparent}
+  100%{box-shadow:0 0 0 0 transparent}
+}
+#enterBtn:hover{animation:none}
+
+.welcome.leaving .welcome-card{opacity:0;transform:translateY(-30px) scale(.96)}
+
+@media (prefers-reduced-motion:reduce){
+  .welcome,.welcome-card,.welcome-photo,.welcome-card h1,.welcome-card p,#enterBtn{animation:none}
+}
