@@ -257,3 +257,10 @@ body{
   .post-gallery img{height:16rem}
   .post-gallery-single img{height:auto;max-height:24rem}
 }
+
+/* ===== Subtle scroll reveal ===== */
+.scroll-reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease var(--reveal-delay,0ms),transform .5s ease var(--reveal-delay,0ms)}
+.scroll-reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){
+  .scroll-reveal,.scroll-reveal.is-visible{opacity:1;transform:none;transition:none}
+}

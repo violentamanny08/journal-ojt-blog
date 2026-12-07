@@ -163,3 +163,27 @@
     if (e.key === "Escape" && document.getElementById("welcome")) enter();
   });
 })();
+/* Scroll reveal: progressively reveal cards and OJT photos as they enter view. */
+(function () {
+  "use strict";
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (!("IntersectionObserver" in window)) return;
+
+  var items = document.querySelectorAll(".timeline .step, .post-card, .post-gallery figure");
+  if (!items.length) return;
+
+  var observer = new IntersectionObserver(function (entries, currentObserver) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        currentObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -32px 0px" });
+
+  items.forEach(function (item, index) {
+    item.style.setProperty("--reveal-delay", (index % 4) * 70 + "ms");
+    item.classList.add("scroll-reveal");
+    observer.observe(item);
+  });
+})();
