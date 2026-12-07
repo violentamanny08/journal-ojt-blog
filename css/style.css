@@ -170,20 +170,16 @@ input.invalid,textarea.invalid{border-color:#C62828}
   .welcome,.welcome-card,.welcome-photo,.welcome-card h1,.welcome-card p,#enterBtn{animation:none}
 }
 
-/* ===== Softer, calmer page background ===== */
+/* ===== Clean, no-grid page background ===== */
 body{
   background-image:
     radial-gradient(ellipse at 14% 8%,color-mix(in srgb,var(--accent) 9%,transparent),transparent 42rem),
-    radial-gradient(ellipse at 86% 88%,color-mix(in srgb,var(--ojt) 7%,transparent),transparent 36rem),
-    linear-gradient(color-mix(in srgb,var(--line) 24%,transparent) 1px,transparent 1px),
-    linear-gradient(90deg,color-mix(in srgb,var(--line) 24%,transparent) 1px,transparent 1px);
-  background-size:auto,auto,48px 48px,48px 48px;
+    radial-gradient(ellipse at 86% 88%,color-mix(in srgb,var(--ojt) 7%,transparent),transparent 36rem);
+  background-size:auto,auto;
 }
 .welcome{
   background-image:
     radial-gradient(ellipse at 14% 8%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 42rem),
-    radial-gradient(ellipse at 86% 88%,color-mix(in srgb,var(--ojt) 9%,transparent),transparent 36rem),
-    linear-gradient(color-mix(in srgb,var(--line) 28%,transparent) 1px,transparent 1px),
-    linear-gradient(90deg,color-mix(in srgb,var(--line) 28%,transparent) 1px,transparent 1px);
-  background-size:auto,auto,48px 48px,48px 48px;
+    radial-gradient(ellipse at 86% 88%,color-mix(in srgb,var(--ojt) 9%,transparent),transparent 36rem);
+  background-size:auto,auto;
 }
